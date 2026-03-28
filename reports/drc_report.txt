@@ -1,0 +1,11 @@
+DRC summary (Cadence Innovus):
+
+Physical verification was performed after place-and-route using Cadence Innovus.
+
+Result:
+- Total DRC violations reported: 34
+- Reported issue type: Minimum width violations on Metal4
+- The violations were primarily associated with I/O and routed signal segments
+
+Note:
+This was an academic implementation flow used to validate the backend process and analyze post-route physical design results.

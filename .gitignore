@@ -1,0 +1,34 @@
+# ===============================
+# ModelSim / Questa
+# ===============================
+
+work/
+*/work/
+transcript
+vsim.wlf
+modelsim.ini
+tcl_stacktrace.txt
+
+*.wlf
+*.vstf
+*.vcd
+*.saif
+*.log
+*.mpf
+*.mti
+*.cr.mti
+
+# ===============================
+# Backup files
+# ===============================
+
+*.bak
+*~
+*.swp
+
+# ===============================
+# OS junk
+# ===============================
+
+.DS_Store
+Thumbs.db
